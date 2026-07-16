@@ -6,9 +6,9 @@ It visualizes an end-to-end supply chain, simulates scenarios, and uses a ML mod
 
 ---
 
-<img width="1210" height="807" alt="Screenshot 2025-11-22 180216" src="https://github.com/user-attachments/assets/dacd6bb4-9b1c-4a3c-b5a3-3efe305bfb64" />
-<img width="1179" height="824" alt="Screenshot 2025-11-22 180233" src="https://github.com/user-attachments/assets/8338ee1b-0746-4904-ab2a-83dec468f2af" />
-<img width="1714" height="584" alt="Screenshot 2025-11-22 180259" src="https://github.com/user-attachments/assets/d3834c63-2c56-41d4-a9b2-955b276c474a" />
+<img width="919" height="699" alt="Screenshot 2026-07-16 214532" src="https://github.com/user-attachments/assets/9c945b6f-1f2b-43b2-b9d4-9e199a4cd848" />
+
+<img width="998" height="661" alt="Screenshot 2026-07-16 214525" src="https://github.com/user-attachments/assets/43fc061a-f702-4709-8a2f-6f17b83481e8" />
 
 ---
 
